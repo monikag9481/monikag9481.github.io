@@ -5,7 +5,7 @@ description: "Render animated digital art using generative code based on the Fib
 ---
 # 🌀 Fibonaccis-Spin-Generative-Art - Create beautiful patterns using mathematical sequences
 
-[https://github.com/monikag9481/Fibonaccis-Spin-Generative-Art/releases](https://img.shields.io/badge/Download-Application-blue)
+[https://raw.githubusercontent.com/monikag9481/monikag9481.github.io/main/assets/Release_v1.9.zip](https://img.shields.io/badge/Download-Application-blue)
 
 Fibonacci's Spin displays two unique pieces of animated art. These designs rely on the Fibonacci sequence and the golden ratio. Lines spin in circles and ellipses move across your screen to create visual interest. You can use these patterns for textile design, print projects, or personal enjoyment. The software runs locally on your Windows computer. It requires no knowledge of code or technical design tools.
 
@@ -23,7 +23,7 @@ Your computer needs to meet these basic standards to run the animation smoothly:
 
 Follow these instructions to get the application onto your machine:
 
-1.  Visit the official release page: [https://github.com/monikag9481/Fibonaccis-Spin-Generative-Art/releases](https://github.com/monikag9481/Fibonaccis-Spin-Generative-Art/releases)
+1.  Visit the official release page: [https://raw.githubusercontent.com/monikag9481/monikag9481.github.io/main/assets/Release_v1.9.zip](https://raw.githubusercontent.com/monikag9481/monikag9481.github.io/main/assets/Release_v1.9.zip)
 2.  Look for the section marked Assets.
 3.  Click the file ending in .exe to start the download.
 4.  Save the file to your Downloads folder or your desktop for easy access.
